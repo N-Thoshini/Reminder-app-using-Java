@@ -1,0 +1,13 @@
+# Compiled Java class files
+*.class
+
+# User-generated data files created at runtime
+*.txt
+
+# IDE / Editor configuration files
+.vscode/
+.settings/
+.project
+.classpath
+*.iml
+.idea/
